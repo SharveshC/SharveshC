@@ -66,7 +66,7 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SharveshC&theme=github&hide_border=true&area=true" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SharveshC&theme=github&hide_border=true&area=true"  width="95%"/>
 </p>
 
 ---
