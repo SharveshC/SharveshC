@@ -16,13 +16,13 @@
 <h3 align="center">👨‍💻 Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
 <h3 align="center">🌐 Frameworks & Libraries</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,flask,django,bootstrap,tailwind,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,django,bootstrap,tailwind,html,css" />
 </p>
 
 <h3 align="center">🗄️ Databases & Cloud</h3>
